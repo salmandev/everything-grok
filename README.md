@@ -41,17 +41,20 @@ Or install multiple skills by pointing at subdirectories.
 
 Copy any skill directory into your local `~/.grok/skills/` or project `.grok/skills/` directory.
 
-## Current Skills (v0.9)
+## Current Skills (v1.0)
 
 | Skill | Category | Description |
 |-------|----------|-------------|
-| [grok-mastery](skills/core/grok-mastery/) | Core | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration, and quality standards. |
-| [agent-workflow](skills/core/agent-workflow/) | Core | Turn multi-step projects into reliable agent workflows with clear goals, milestones, and state management. |
-| [deep-research](skills/research/deep-research/) | Research | Rigorous multi-source research, source evaluation, synthesis, and explicit handling of uncertainty. |
-| [code-architect](skills/coding/code-architect/) | Coding | Design and implement high-quality software with emphasis on correctness, clarity, maintainability, and appropriate simplicity. |
-| [writing-excellence](skills/creative/writing-excellence/) | Creative | Produce high-signal writing focused on clarity, precision, and intellectual honesty. |
-| [image-prompt-master](skills/creative/image-prompt-master/) | Creative | Create strong prompts and iterate effectively for image and video generation. |
-| [task-clarity](skills/productivity/task-clarity/) | Productivity | Turn vague requests into clear, actionable tasks with defined scope and success criteria. |
+| [grok-mastery](skills/core/grok-mastery/) | Core | How to extract maximum performance from Grok. |
+| [agent-workflow](skills/core/agent-workflow/) | Core | Turn multi-step projects into reliable agent workflows. |
+| [truth-seeking](skills/core/truth-seeking/) | Core | Prioritize accuracy and intellectual honesty. |
+| [iterative-refinement](skills/core/iterative-refinement/) | Core | Improve work through deliberate critique cycles. |
+| [deep-research](skills/research/deep-research/) | Research | Rigorous multi-source research and synthesis. |
+| [code-architect](skills/coding/code-architect/) | Coding | Design and implement high-quality software. |
+| [debugging](skills/coding/debugging/) | Coding | Systematically find and fix bugs. |
+| [writing-excellence](skills/creative/writing-excellence/) | Creative | High-signal writing focused on clarity and precision. |
+| [image-prompt-master](skills/creative/image-prompt-master/) | Creative | Strong prompts and iteration for image/video generation. |
+| [task-clarity](skills/productivity/task-clarity/) | Productivity | Turn vague requests into clear, actionable tasks. |
 
 ## Contributing
 
