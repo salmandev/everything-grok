@@ -19,7 +19,9 @@ Fundamental skills for getting the best out of Grok.
 
 ### Coding
 
-*(Coming next)*
+| Skill | Description |
+|-------|-------------|
+| [code-architect](coding/code-architect/) | Design and implement high-quality software with strong emphasis on correctness, clarity, maintainability, and appropriate simplicity. |
 
 ### Creative
 
