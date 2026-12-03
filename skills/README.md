@@ -33,7 +33,9 @@ Fundamental skills for getting the best out of Grok.
 
 ### Productivity
 
-*(Planned)*
+| Skill | Description |
+|-------|-------------|
+| [task-clarity](productivity/task-clarity/) | Turn vague requests into clear, actionable tasks with defined scope and success criteria. |
 
 ### Domain
 
