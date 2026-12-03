@@ -13,7 +13,9 @@ Fundamental skills for getting the best out of Grok.
 
 ### Research
 
-*(Coming next)*
+| Skill | Description |
+|-------|-------------|
+| [deep-research](research/deep-research/) | Rigorous multi-source research, source evaluation, synthesis, and explicit handling of uncertainty. |
 
 ### Coding
 
