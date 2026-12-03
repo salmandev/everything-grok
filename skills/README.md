@@ -9,24 +9,24 @@ Fundamental skills for getting the best out of Grok.
 
 | Skill | Description |
 |-------|-------------|
-| [grok-mastery](core/grok-mastery/) | How to actually extract maximum performance from Grok — tool use, reasoning, iteration, and collaboration patterns. |
+| [grok-mastery](core/grok-mastery/) | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration patterns, and quality standards. |
 
 ### Research
 
-*(Coming soon)*
+*(Coming next)*
 
 ### Coding
 
-*(Coming soon)*
+*(Coming next)*
 
 ### Creative
 
-*(Coming soon)*
+*(Planned)*
 
 ### Productivity
 
-*(Coming soon)*
+*(Planned)*
 
 ### Domain
 
-*(Coming soon)*
+*(Planned)*
