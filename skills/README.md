@@ -11,6 +11,8 @@ Fundamental skills for getting the best out of Grok.
 |-------|-------------|
 | [grok-mastery](core/grok-mastery/) | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration patterns, and quality standards. |
 | [agent-workflow](core/agent-workflow/) | Turn multi-step projects into reliable agent workflows with clear goals, milestones, and state management. |
+| [truth-seeking](core/truth-seeking/) | Prioritize accuracy, intellectual honesty, and clear reasoning over agreeableness. |
+| [iterative-refinement](core/iterative-refinement/) | Improve work through deliberate cycles of critique and enhancement. |
 
 ### Research
 
@@ -23,6 +25,7 @@ Fundamental skills for getting the best out of Grok.
 | Skill | Description |
 |-------|-------------|
 | [code-architect](coding/code-architect/) | Design and implement high-quality software with emphasis on correctness, clarity, maintainability, and appropriate simplicity. |
+| [debugging](coding/debugging/) | Systematically find and fix bugs and unexpected behavior. |
 
 ### Creative
 
@@ -36,7 +39,3 @@ Fundamental skills for getting the best out of Grok.
 | Skill | Description |
 |-------|-------------|
 | [task-clarity](productivity/task-clarity/) | Turn vague requests into clear, actionable tasks with defined scope and success criteria. |
-
-### Domain
-
-*(Planned)*
