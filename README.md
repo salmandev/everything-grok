@@ -46,6 +46,7 @@ Copy any skill directory into your local `~/.grok/skills/` or project `.grok/ski
 | Skill | Category | Description |
 |-------|----------|-------------|
 | [grok-mastery](skills/core/grok-mastery/) | Core | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration, and quality standards. |
+| [deep-research](skills/research/deep-research/) | Research | Rigorous multi-source research, source evaluation, synthesis, and explicit handling of uncertainty. |
 
 More high-quality skills are being added.
 
