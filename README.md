@@ -45,7 +45,9 @@ Copy any skill directory into your local `~/.grok/skills/` or project `.grok/ski
 
 | Skill | Category | Description |
 |-------|----------|-------------|
-| *Coming soon* | | High-quality skills are being added |
+| [grok-mastery](skills/core/grok-mastery/) | Core | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration, and quality standards. |
+
+More high-quality skills are being added.
 
 ## Contributing
 
