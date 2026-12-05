@@ -2,29 +2,20 @@
 
 **The highest-signal collection of skills for getting the absolute maximum out of Grok.**
 
-Built in close collaboration with Grok. Every skill encodes real operating patterns — not generic AI advice.
+Built collaboratively with Grok. Focused on real operating patterns, not generic advice.
 
-## Status: v1.2 — ~50 Skills
+## Status: v1.3 — 70+ Skills
 
-### Core
-`grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration` · `first-principles` · `second-order-thinking` · `mental-models` · `circle-of-competence`
+Growing collection across:
 
-### Research
-`deep-research` · `source-evaluation` · `fact-checking` · `competitive-analysis`
+- **Core** reasoning & collaboration
+- **Research** & truth-seeking
+- **Coding** & software engineering
+- **Creative** work & communication
+- **Productivity** systems
+- **Domain** skills (product, security, DevOps, leadership, etc.)
 
-### Coding
-`code-architect` · `debugging` · `code-review` · `testing-strategy` · `system-design` · `api-design` · `refactoring` · `performance-optimization` · `security-mindset` · `observability`
-
-### Creative
-`writing-excellence` · `image-prompt-master` · `documentation` · `storytelling` · `presentation` · `professional-comms` · `copywriting`
-
-### Productivity
-`task-clarity` · `planning` · `knowledge-management` · `focus-execution` · `time-blocking` · `review-rituals`
-
-### Domain
-`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment` · `negotiation` · `experiment-design` · `metrics-definition` · `incident-response` · `architecture-decision-records`
-
-Full details in [skills/README.md](skills/README.md).
+See [skills/README.md](skills/README.md) for the full categorized list.
 
 ## Installation
 
@@ -32,12 +23,12 @@ Full details in [skills/README.md](skills/README.md).
 bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/core/grok-mastery
 ```
 
-Or copy skill folders into `~/.grok/skills/`.
+Or copy any skill directory into `~/.grok/skills/`.
 
 ## Philosophy
 
 - Quality over quantity
-- Encode non-obvious knowledge
+- Non-obvious, high-leverage knowledge only
 - Progressive disclosure
 - Truth-seeking first
 
