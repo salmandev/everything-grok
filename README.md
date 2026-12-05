@@ -1,37 +1,30 @@
 # everything-grok
 
-**The highest-signal collection of skills, workflows, and knowledge for getting the absolute maximum out of Grok.**
+**The highest-signal collection of skills for getting the absolute maximum out of Grok.**
 
-This repository is built in close collaboration with Grok itself. Every skill is designed around how Grok actually thinks, uses tools, reasons, and performs at its best — not generic AI advice.
+Built in close collaboration with Grok. Every skill encodes real operating patterns — not generic AI advice.
 
-## Philosophy
+## Status: v1.2 — ~50 Skills
 
-- **Quality over quantity.** A skill only belongs here if it meaningfully improves outcomes.
-- **Encode non-obvious knowledge.** Skills capture procedures, decision frameworks, and tool-use patterns that are not obvious from general training.
-- **Progressive disclosure.** Skills are modular and load only what is needed.
-- **Truth-seeking first.** Prefer accuracy, steelmanning, and intellectual honesty over flattery or speed.
+### Core
+`grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration` · `first-principles` · `second-order-thinking` · `mental-models` · `circle-of-competence`
 
-## Current Status: v1.1 — 30 Skills
+### Research
+`deep-research` · `source-evaluation` · `fact-checking` · `competitive-analysis`
 
-### Core (7)
-`grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration`
+### Coding
+`code-architect` · `debugging` · `code-review` · `testing-strategy` · `system-design` · `api-design` · `refactoring` · `performance-optimization` · `security-mindset` · `observability`
 
-### Research (3)
-`deep-research` · `source-evaluation` · `fact-checking`
+### Creative
+`writing-excellence` · `image-prompt-master` · `documentation` · `storytelling` · `presentation` · `professional-comms` · `copywriting`
 
-### Coding (6)
-`code-architect` · `debugging` · `code-review` · `testing-strategy` · `system-design` · `api-design`
+### Productivity
+`task-clarity` · `planning` · `knowledge-management` · `focus-execution` · `time-blocking` · `review-rituals`
 
-### Creative (6)
-`writing-excellence` · `image-prompt-master` · `documentation` · `storytelling` · `presentation` · `professional-comms`
+### Domain
+`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment` · `negotiation` · `experiment-design` · `metrics-definition` · `incident-response` · `architecture-decision-records`
 
-### Productivity (4)
-`task-clarity` · `planning` · `knowledge-management` · `focus-execution`
-
-### Domain (4)
-`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment`
-
-See [skills/README.md](skills/README.md) for full descriptions.
+Full details in [skills/README.md](skills/README.md).
 
 ## Installation
 
@@ -39,11 +32,14 @@ See [skills/README.md](skills/README.md) for full descriptions.
 bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/core/grok-mastery
 ```
 
-Or copy any skill folder into your `~/.grok/skills/` directory.
+Or copy skill folders into `~/.grok/skills/`.
 
-## Contributing
+## Philosophy
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Quality over quantity.
+- Quality over quantity
+- Encode non-obvious knowledge
+- Progressive disclosure
+- Truth-seeking first
 
 ## License
 
