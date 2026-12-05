@@ -1,41 +1,57 @@
-# Skills Index
+# Skills Index — everything-grok v1.1
 
-All skills follow the official Grok skill format.
+30 high-signal skills.
 
-## Categories
-
-### Core
-Fundamental skills for getting the best out of Grok.
-
+## Core
 | Skill | Description |
 |-------|-------------|
-| [grok-mastery](core/grok-mastery/) | How to extract maximum performance from Grok — tool use, reasoning, iteration, collaboration patterns, and quality standards. |
-| [agent-workflow](core/agent-workflow/) | Turn multi-step projects into reliable agent workflows with clear goals, milestones, and state management. |
-| [truth-seeking](core/truth-seeking/) | Prioritize accuracy, intellectual honesty, and clear reasoning over agreeableness. |
-| [iterative-refinement](core/iterative-refinement/) | Improve work through deliberate cycles of critique and enhancement. |
+| [grok-mastery](core/grok-mastery/) | Maximum performance from Grok |
+| [agent-workflow](core/agent-workflow/) | Reliable multi-step agent workflows |
+| [truth-seeking](core/truth-seeking/) | Accuracy and intellectual honesty |
+| [iterative-refinement](core/iterative-refinement/) | Deliberate improvement cycles |
+| [decision-making](core/decision-making/) | Structured decisions under uncertainty |
+| [prioritization](core/prioritization/) | Focus on highest-leverage work |
+| [feedback-integration](core/feedback-integration/) | Turn feedback into better work |
 
-### Research
-
+## Research
 | Skill | Description |
 |-------|-------------|
-| [deep-research](research/deep-research/) | Rigorous multi-source research, source evaluation, synthesis, and explicit handling of uncertainty. |
+| [deep-research](research/deep-research/) | Rigorous multi-source research |
+| [source-evaluation](research/source-evaluation/) | Assess credibility of sources |
+| [fact-checking](research/fact-checking/) | Verify claims accurately |
 
-### Coding
-
+## Coding
 | Skill | Description |
 |-------|-------------|
-| [code-architect](coding/code-architect/) | Design and implement high-quality software with emphasis on correctness, clarity, maintainability, and appropriate simplicity. |
-| [debugging](coding/debugging/) | Systematically find and fix bugs and unexpected behavior. |
+| [code-architect](coding/code-architect/) | High-quality software design & implementation |
+| [debugging](coding/debugging/) | Systematic root-cause debugging |
+| [code-review](coding/code-review/) | Effective code review |
+| [testing-strategy](coding/testing-strategy/) | Smart testing approaches |
+| [system-design](coding/system-design/) | Scalable system architecture |
+| [api-design](coding/api-design/) | Clear, stable API design |
 
-### Creative
-
+## Creative
 | Skill | Description |
 |-------|-------------|
-| [writing-excellence](creative/writing-excellence/) | Produce high-signal writing focused on clarity, precision, and intellectual honesty. |
-| [image-prompt-master](creative/image-prompt-master/) | Create strong prompts and iterate effectively for image and video generation. |
+| [writing-excellence](creative/writing-excellence/) | High-signal writing |
+| [image-prompt-master](creative/image-prompt-master/) | Strong image & video prompts |
+| [documentation](creative/documentation/) | Useful, lasting documentation |
+| [storytelling](creative/storytelling/) | Engaging narrative structure |
+| [presentation](creative/presentation/) | Clear presentations |
+| [professional-comms](creative/professional-comms/) | Effective professional communication |
 
-### Productivity
-
+## Productivity
 | Skill | Description |
 |-------|-------------|
-| [task-clarity](productivity/task-clarity/) | Turn vague requests into clear, actionable tasks with defined scope and success criteria. |
+| [task-clarity](productivity/task-clarity/) | Turn vague goals into clear tasks |
+| [planning](productivity/planning/) | Realistic, actionable plans |
+| [knowledge-management](productivity/knowledge-management/) | Capture and retrieve knowledge |
+| [focus-execution](productivity/focus-execution/) | Protect attention and execute |
+
+## Domain
+| Skill | Description |
+|-------|-------------|
+| [data-analysis](domain/data-analysis/) | Rigorous data analysis |
+| [product-thinking](domain/product-thinking/) | User & business product reasoning |
+| [learning-acceleration](domain/learning-acceleration/) | Learn new skills faster |
+| [risk-assessment](domain/risk-assessment/) | Systematic risk identification |
