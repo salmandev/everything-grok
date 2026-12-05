@@ -11,54 +11,39 @@ This repository is built in close collaboration with Grok itself. Every skill is
 - **Progressive disclosure.** Skills are modular and load only what is needed.
 - **Truth-seeking first.** Prefer accuracy, steelmanning, and intellectual honesty over flattery or speed.
 
-## Repository Structure
+## Current Status: v1.1 — 30 Skills
 
-```
-everything-grok/
-├── skills/                   # All skills (official format)
-│   ├── core/                 # Fundamental Grok mastery
-│   ├── research/
-│   ├── coding/
-│   ├── creative/
-│   ├── productivity/
-│   └── domain/
-├── templates/                # Skill templates
-├── docs/                     # Guides and philosophy
-└── examples/                 # End-to-end workflows
-```
+### Core (7)
+`grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration`
+
+### Research (3)
+`deep-research` · `source-evaluation` · `fact-checking`
+
+### Coding (6)
+`code-architect` · `debugging` · `code-review` · `testing-strategy` · `system-design` · `api-design`
+
+### Creative (6)
+`writing-excellence` · `image-prompt-master` · `documentation` · `storytelling` · `presentation` · `professional-comms`
+
+### Productivity (4)
+`task-clarity` · `planning` · `knowledge-management` · `focus-execution`
+
+### Domain (4)
+`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment`
+
+See [skills/README.md](skills/README.md) for full descriptions.
 
 ## Installation
-
-### Using the skill-installer (recommended)
 
 ```bash
 bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/core/grok-mastery
 ```
 
-Or install multiple skills by pointing at subdirectories.
-
-### Manual
-
-Copy any skill directory into your local `~/.grok/skills/` or project `.grok/skills/` directory.
-
-## Current Skills (v1.0)
-
-| Skill | Category | Description |
-|-------|----------|-------------|
-| [grok-mastery](skills/core/grok-mastery/) | Core | How to extract maximum performance from Grok. |
-| [agent-workflow](skills/core/agent-workflow/) | Core | Turn multi-step projects into reliable agent workflows. |
-| [truth-seeking](skills/core/truth-seeking/) | Core | Prioritize accuracy and intellectual honesty. |
-| [iterative-refinement](skills/core/iterative-refinement/) | Core | Improve work through deliberate critique cycles. |
-| [deep-research](skills/research/deep-research/) | Research | Rigorous multi-source research and synthesis. |
-| [code-architect](skills/coding/code-architect/) | Coding | Design and implement high-quality software. |
-| [debugging](skills/coding/debugging/) | Coding | Systematically find and fix bugs. |
-| [writing-excellence](skills/creative/writing-excellence/) | Creative | High-signal writing focused on clarity and precision. |
-| [image-prompt-master](skills/creative/image-prompt-master/) | Creative | Strong prompts and iteration for image/video generation. |
-| [task-clarity](skills/productivity/task-clarity/) | Productivity | Turn vague requests into clear, actionable tasks. |
+Or copy any skill folder into your `~/.grok/skills/` directory.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). We care more about depth and usefulness than volume.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Quality over quantity.
 
 ## License
 
