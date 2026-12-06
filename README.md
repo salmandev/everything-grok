@@ -2,33 +2,33 @@
 
 **High-signal skills for getting the most out of Grok.**
 
-Built collaboratively with Grok. Focused on real operating patterns.
+## Status: v1.5
 
-## Status: v1.4
+~90+ carefully crafted skills.
 
-80+ skills across Core, Research, Coding, Creative, Productivity, and Domain.
+### What’s new in v1.5 (12 skills)
 
-### Highlight: Post-Quantum Cryptography (new)
+**Core:** `pre-mortem`, `analogical-thinking`  
+**Coding:** `error-handling`, `api-versioning`  
+**Creative:** `editing`  
+**Productivity:** `energy-management`, `decision-log`  
+**Domain/Security:** `privacy-engineering`, `supply-chain-security`, `zero-trust`  
+(+ continued strength in Post-Quantum Cryptography from v1.4)
 
-In response to the December 2026 NSA advisory and NIST IR 8547 timelines, this release adds dedicated skills for:
-
-- `post-quantum-cryptography` — migration guidance, ML-KEM / ML-DSA, hybrid approaches, 2030/2035 timelines
-- `crypto-inventory` — discovering where RSA, ECC, and other algorithms are used
-- `hybrid-cryptography` — designing classical + PQC combinations
-- `key-management` — full key lifecycle
-- `threat-modeling` — systematic threat identification
-
-These complement the existing `cybersecurity`, `security-mindset`, and related skills.
-
-See [skills/README.md](skills/README.md) for the full list.
+Full categorized list: [skills/README.md](skills/README.md)
 
 ## Installation
 
 ```bash
-bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/domain/post-quantum-cryptography
+bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/core/grok-mastery
 ```
 
-Or copy skill folders into `~/.grok/skills/`.
+Or copy any skill folder into `~/.grok/skills/`.
+
+## Skills vs Plugins
+
+This repository focuses on **Skills** (modular instruction packages).  
+Plugins (heavier extensions, sometimes with code or marketplace packaging) can be explored later if needed.
 
 ## Philosophy
 
