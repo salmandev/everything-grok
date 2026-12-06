@@ -2,28 +2,22 @@
 
 **High-signal skills for getting the most out of Grok.**
 
-Part of the everything-* family (alongside everything-gemini, everything-bob, etc.).
+Part of the everything-* family.
 
-## Status: v1.6
+## Status: v1.7
 
-Approaching 100 high-quality skills.
+100+ high-quality skills.
 
-### v1.6 Focus — AI/Agent Excellence + Engineering Leadership
+### Recent Focus
 
-New skills include:
-- `multi-agent-orchestration`
-- `agent-evaluation`
-- `tool-use-excellence`
-- `prompt-architecture`
-- `memory-systems`
-- `context-management`
-- `ai-safety-basics`
-- `research-to-engineering`
-- `engineering-leadership`
+- **v1.4** — Post-Quantum Cryptography suite
+- **v1.5** — Core thinking + security depth
+- **v1.6** — AI/Agent Excellence + Engineering Leadership
+- **v1.7** — Writing, Content & Communication + Product Strategy
 
-Plus continued strength in Post-Quantum Cryptography, security, coding, and core reasoning.
+New in v1.7 include: `clarity`, `structure`, `persuasion`, `storytelling-for-business`, `headline-writing`, `audience-awareness`, `product-strategy`, `positioning`.
 
-Full list: [skills/README.md](skills/README.md)
+See [skills/README.md](skills/README.md) for the full categorized list.
 
 ## Installation
 
