@@ -1,23 +1,23 @@
-# Skills Index — everything-grok v1.6
+# Skills Index — everything-grok v1.7
 
-100-oriented high-signal skills collection.
+High-signal skills collection (100+).
 
 ## Core
-`grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration` · `first-principles` · `second-order-thinking` · `mental-models` · `circle-of-competence` · `inversion` · `problem-decomposition` · `pre-mortem` · `analogical-thinking`
+Strong foundation in reasoning, decision-making, mental models, pre-mortem, inversion, problem-decomposition, etc.
 
 ## Research
-`deep-research` · `source-evaluation` · `fact-checking` · `competitive-analysis`
+Deep research, source evaluation, fact-checking, competitive analysis.
 
 ## Coding
-`code-architect` · `debugging` · `code-review` · `testing-strategy` · `system-design` · `api-design` · `refactoring` · `performance-optimization` · `security-mindset` · `observability` · `database-design` · `concurrency` · `distributed-systems` · `dependency-management` · `error-handling` · `api-versioning`
+Architecture, debugging, testing, system design, concurrency, distributed systems, security, error handling, API versioning, dependency management.
 
-## Creative
-`writing-excellence` · `image-prompt-master` · `documentation` · `storytelling` · `presentation` · `professional-comms` · `copywriting` · `technical-writing` · `editing`
+## Creative & Communication (v1.7 focus)
+`writing-excellence` · `clarity` · `structure` · `persuasion` · `storytelling` · `storytelling-for-business` · `editing` · `headline-writing` · `audience-awareness` · `technical-writing` · `copywriting` · `documentation` · `presentation` · `professional-comms` · `image-prompt-master`
 
 ## Productivity
-`task-clarity` · `planning` · `knowledge-management` · `focus-execution` · `time-blocking` · `review-rituals` · `energy-management` · `decision-log`
+Task clarity, planning, energy management, decision log, focus, reviews, etc.
 
-## Domain, Security & AI/Agents
-Includes: post-quantum-cryptography, crypto-inventory, hybrid-cryptography, key-management, threat-modeling, privacy-engineering, supply-chain-security, zero-trust, secure-coding, cybersecurity, devops, leadership, engineering-leadership, multi-agent-orchestration, agent-evaluation, tool-use-excellence, prompt-architecture, memory-systems, context-management, ai-safety-basics, research-to-engineering, and more.
+## Domain, Security, AI/Agents & Product
+Post-quantum cryptography suite, threat modeling, zero-trust, privacy, supply-chain, multi-agent orchestration, agent evaluation, tool-use, prompt architecture, memory & context management, product-strategy, positioning, engineering-leadership, and more.
 
-**v1.6 focus**: AI/Agent Excellence + Engineering Leadership batch.
+**v1.7** strengthens Writing, Content & Communication + Product Strategy.
