@@ -1,34 +1,39 @@
 # everything-grok
 
-**The highest-signal collection of skills for getting the absolute maximum out of Grok.**
+**High-signal skills for getting the most out of Grok.**
 
-Built collaboratively with Grok. Focused on real operating patterns, not generic advice.
+Built collaboratively with Grok. Focused on real operating patterns.
 
-## Status: v1.3 — 70+ Skills
+## Status: v1.4
 
-Growing collection across:
+80+ skills across Core, Research, Coding, Creative, Productivity, and Domain.
 
-- **Core** reasoning & collaboration
-- **Research** & truth-seeking
-- **Coding** & software engineering
-- **Creative** work & communication
-- **Productivity** systems
-- **Domain** skills (product, security, DevOps, leadership, etc.)
+### Highlight: Post-Quantum Cryptography (new)
 
-See [skills/README.md](skills/README.md) for the full categorized list.
+In response to the December 2026 NSA advisory and NIST IR 8547 timelines, this release adds dedicated skills for:
+
+- `post-quantum-cryptography` — migration guidance, ML-KEM / ML-DSA, hybrid approaches, 2030/2035 timelines
+- `crypto-inventory` — discovering where RSA, ECC, and other algorithms are used
+- `hybrid-cryptography` — designing classical + PQC combinations
+- `key-management` — full key lifecycle
+- `threat-modeling` — systematic threat identification
+
+These complement the existing `cybersecurity`, `security-mindset`, and related skills.
+
+See [skills/README.md](skills/README.md) for the full list.
 
 ## Installation
 
 ```bash
-bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/core/grok-mastery
+bash /path/to/skill-installer/scripts/install-skill.sh --repo salmandev/everything-grok --path skills/domain/post-quantum-cryptography
 ```
 
-Or copy any skill directory into `~/.grok/skills/`.
+Or copy skill folders into `~/.grok/skills/`.
 
 ## Philosophy
 
 - Quality over quantity
-- Non-obvious, high-leverage knowledge only
+- Non-obvious, high-leverage knowledge
 - Progressive disclosure
 - Truth-seeking first
 
