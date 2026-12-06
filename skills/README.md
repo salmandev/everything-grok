@@ -1,6 +1,6 @@
-# Skills Index — everything-grok v1.3
+# Skills Index — everything-grok v1.4
 
-Expanding high-quality collection (70+ skills).
+High-signal skills collection (80+).
 
 ## Core
 `grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration` · `first-principles` · `second-order-thinking` · `mental-models` · `circle-of-competence` · `inversion`
@@ -17,7 +17,7 @@ Expanding high-quality collection (70+ skills).
 ## Productivity
 `task-clarity` · `planning` · `knowledge-management` · `focus-execution` · `time-blocking` · `review-rituals`
 
-## Domain
-`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment` · `negotiation` · `experiment-design` · `metrics-definition` · `incident-response` · `architecture-decision-records` · `cybersecurity` · `devops` · `leadership`
+## Domain & Security
+`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment` · `negotiation` · `experiment-design` · `metrics-definition` · `incident-response` · `architecture-decision-records` · `cybersecurity` · `devops` · `leadership` · **`post-quantum-cryptography`** · **`crypto-inventory`** · **`hybrid-cryptography`** · **`key-management`** · **`threat-modeling`**
 
-Individual SKILL.md files contain the full instructions.
+New in v1.4: Strong focus on post-quantum migration aligned with 2026 NSA / NIST guidance.
