@@ -1,6 +1,6 @@
-# Skills Index — everything-grok v1.5
+# Skills Index — everything-grok v1.6
 
-~90+ high-signal skills.
+100-oriented high-signal skills collection.
 
 ## Core
 `grok-mastery` · `agent-workflow` · `truth-seeking` · `iterative-refinement` · `decision-making` · `prioritization` · `feedback-integration` · `first-principles` · `second-order-thinking` · `mental-models` · `circle-of-competence` · `inversion` · `problem-decomposition` · `pre-mortem` · `analogical-thinking`
@@ -17,7 +17,7 @@
 ## Productivity
 `task-clarity` · `planning` · `knowledge-management` · `focus-execution` · `time-blocking` · `review-rituals` · `energy-management` · `decision-log`
 
-## Domain & Security
-`data-analysis` · `product-thinking` · `learning-acceleration` · `risk-assessment` · `negotiation` · `experiment-design` · `metrics-definition` · `incident-response` · `architecture-decision-records` · `cybersecurity` · `devops` · `leadership` · `secure-coding` · `post-quantum-cryptography` · `crypto-inventory` · `hybrid-cryptography` · `key-management` · `threat-modeling` · `privacy-engineering` · `supply-chain-security` · `zero-trust`
+## Domain, Security & AI/Agents
+Includes: post-quantum-cryptography, crypto-inventory, hybrid-cryptography, key-management, threat-modeling, privacy-engineering, supply-chain-security, zero-trust, secure-coding, cybersecurity, devops, leadership, engineering-leadership, multi-agent-orchestration, agent-evaluation, tool-use-excellence, prompt-architecture, memory-systems, context-management, ai-safety-basics, research-to-engineering, and more.
 
-**v1.5** adds 12 more high-quality skills across core thinking, coding, creative, productivity, and security domains.
+**v1.6 focus**: AI/Agent Excellence + Engineering Leadership batch.
