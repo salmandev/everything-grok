@@ -1,79 +1,96 @@
 # everything-grok
 
-**The high-signal skills, rules, plugins & agent ecosystem for Grok.**
+**The complete high-signal skills, rules, plugins & agent ecosystem for Grok.**
 
 Built with Grok, for Grok.
 
-## Vision
+[![Version](https://img.shields.io/badge/version-2.0.0-blue)](https://github.com/salmandev/everything-grok)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A complete, high-quality ecosystem anyone can use:
+---
 
-- **Skills** — On-demand expert instruction packages
-- **Rules** — Persistent behavioral guidelines
-- **Plugins** — Curated domain packs
-- **Scripts** — Simple installation helpers
-- Broad coverage: reasoning, security (including Post-Quantum), agents, engineering, writing, product, leadership
+## What is this?
 
-## Current Status: v1.9
+A serious, high-quality ecosystem that gives Grok (and Grok-based agents/bots) deep capabilities across:
 
-### Components
+- Reasoning & decision making
+- Post-Quantum Cryptography & modern security
+- Multi-agent systems & tool use
+- Software engineering & architecture
+- Professional writing & communication
+- Product strategy & leadership
+- Productivity systems
 
-| Component | Status |
-|---------|--------|
-| Skills | 100+ high-quality skills |
-| Rules | Core + style rules (truth-seeking, intellectual honesty, clarity, conciseness) |
-| Plugins | `post-quantum`, `agent-excellence`, `writing-pro`, `security-core` |
-| Scripts | Basic `install-skills.sh` |
+It follows the spirit of ambitious projects like Everything Claude Code (ECC) while staying native to how Grok actually works.
 
-### Plugin Highlights
+## v2.0 Highlights
 
-- **post-quantum** — Full PQC migration suite (timely for 2026 NSA/NIST guidance)
-- **agent-excellence** — Multi-agent, evaluation, tool-use, memory, context
-- **writing-pro** — Clarity, structure, persuasion, editing, headlines
-- **security-core** — Threat modeling, secure coding, zero-trust, supply chain
+- **100+ high-signal skills**
+- **Rules system** (truth-seeking, intellectual honesty, clarity, conciseness…)
+- **6 real plugins**:
+  - `post-quantum`
+  - `agent-excellence`
+  - `writing-pro`
+  - `security-core`
+  - `engineering-leadership`
+  - `product-strategy`
+- Clean install script
+- `AGENTS.md` for agent/bot usage
+- Production-ready structure
 
 ## Quick Start
 
 ```bash
-# Clone
 git clone https://github.com/salmandev/everything-grok.git
 cd everything-grok
 
-# Install all skills (simple helper)
+# Install all skills
 bash scripts/install-skills.sh
 
-# Or install one skill
+# Or install a specific skill
 bash scripts/install-skills.sh core/grok-mastery
 ```
 
-Skills are installed to `~/.grok/skills/` by default.
+Skills go to `~/.grok/skills/` by default.
 
-## Repository Layout
+## Plugins
+
+| Plugin | Focus |
+|--------|------|
+| **post-quantum** | PQC migration, crypto inventory, hybrid cryptography (aligned with 2026 NSA/NIST guidance) |
+| **agent-excellence** | Multi-agent orchestration, evaluation, tool-use, memory, context |
+| **writing-pro** | Clarity, structure, persuasion, editing, headlines |
+| **security-core** | Threat modeling, secure coding, zero-trust, supply chain |
+| **engineering-leadership** | Leading teams, decisions, prioritization, feedback |
+| **product-strategy** | Product thinking, positioning, metrics, experiments |
+
+## Repository Structure
 
 ```
 everything-grok/
-├── skills/           # Main skill library
-├── rules/            # Persistent rules
+├── skills/                 # 100+ categorized skills
+├── rules/                  # Persistent behavioral rules
 │   ├── core/
 │   └── style/
-├── plugins/          # Curated packs
-│   ├── post-quantum/
-│   ├── agent-excellence/
-│   ├── writing-pro/
-│   └── security-core/
-├── scripts/          # Install helpers
+├── plugins/                # Curated capability packs
+├── scripts/                # Install helpers
 ├── templates/
+├── AGENTS.md
 └── package.json
 ```
 
 ## Philosophy
 
-- Quality over quantity
-- Non-obvious, high-leverage knowledge
+- **Quality over quantity**
+- Non-obvious, high-leverage knowledge only
 - Progressive disclosure
 - Truth-seeking first
-- Actually useful in real work
+- Actually useful in real professional work
 
 ## License
 
 MIT
+
+---
+
+Built with care. Feedback and contributions welcome.
