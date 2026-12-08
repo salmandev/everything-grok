@@ -1,0 +1,15 @@
+{
+  "name": "product-strategy",
+  "version": "1.0.0",
+  "description": "Product thinking, strategy, positioning and prioritization",
+  "skills": [
+    "product-strategy",
+    "product-thinking",
+    "positioning",
+    "prioritization",
+    "metrics-definition",
+    "experiment-design",
+    "competitive-analysis"
+  ],
+  "tags": ["product", "strategy", "positioning", "metrics"]
+}
