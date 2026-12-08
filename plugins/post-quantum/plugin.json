@@ -1,0 +1,13 @@
+{
+  "name": "post-quantum",
+  "version": "1.0.0",
+  "description": "Post-Quantum Cryptography migration and crypto-agility pack for Grok",
+  "skills": [
+    "post-quantum-cryptography",
+    "crypto-inventory",
+    "hybrid-cryptography",
+    "key-management",
+    "threat-modeling"
+  ],
+  "tags": ["security", "cryptography", "pqc", "nist", "migration"]
+}
