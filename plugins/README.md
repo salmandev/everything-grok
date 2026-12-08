@@ -1,30 +1,30 @@
 # Plugins
 
-Plugins are heavier packages that can bundle:
+Curated bundles of related skills (and optionally rules) for major capability areas.
 
-- Multiple related skills
-- Rules
-- Optional scripts or tool definitions
-- Metadata for discovery
+## Available Plugins
 
-They are the recommended way to distribute curated sets of capabilities (e.g. "Post-Quantum Security Pack", "Engineering Leadership Pack", "Full Writing Suite").
+| Plugin | Description |
+|--------|-------------|
+| **post-quantum** | Post-Quantum Cryptography migration, inventory, hybrid schemes, key management |
+| **agent-excellence** | Multi-agent orchestration, evaluation, tool-use, memory, context, safety |
+| **writing-pro** | Clarity, structure, persuasion, editing, headlines, audience-aware writing |
+| **security-core** | Threat modeling, secure coding, zero-trust, supply chain, privacy |
 
-## Structure (recommended)
+## Plugin Format
 
+Each plugin contains a `plugin.json` with metadata and the list of skills it includes.
+
+```json
+{
+  "name": "plugin-name",
+  "version": "1.0.0",
+  "description": "...",
+  "skills": ["skill-a", "skill-b"],
+  "tags": ["tag1", "tag2"]
+}
 ```
-plugins/
-  <plugin-name>/
-    plugin.json          # metadata
-    skills/              # bundled skills
-    rules/               # bundled rules (optional)
-    README.md
-```
 
-## Planned Plugins
+## Future
 
-- `post-quantum` — PQC migration, crypto inventory, hybrid crypto, key management
-- `agent-excellence` — multi-agent, evaluation, tool-use, memory, context
-- `writing-pro` — clarity, structure, persuasion, editing, headlines, audience
-- `security-core` — threat modeling, secure coding, zero-trust, supply chain
-
-More will be added as the ecosystem matures.
+More plugins will be added (engineering-leadership, product-strategy, research-suite, etc.).
