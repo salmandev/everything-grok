@@ -1,0 +1,16 @@
+{
+  "name": "agent-excellence",
+  "version": "1.0.0",
+  "description": "High-performance agent design, evaluation, tool use, memory and multi-agent orchestration",
+  "skills": [
+    "multi-agent-orchestration",
+    "agent-evaluation",
+    "tool-use-excellence",
+    "prompt-architecture",
+    "memory-systems",
+    "context-management",
+    "ai-safety-basics",
+    "research-to-engineering"
+  ],
+  "tags": ["agents", "multi-agent", "tool-use", "evaluation", "memory"]
+}
