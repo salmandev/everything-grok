@@ -1,0 +1,24 @@
+{
+  "name": "everything-grok",
+  "version": "1.8.0",
+  "description": "The high-signal skills, rules, plugins and agent ecosystem for Grok — built with Grok, for Grok.",
+  "keywords": [
+    "grok",
+    "xai",
+    "skills",
+    "rules",
+    "plugins",
+    "agent",
+    "everything-grok"
+  ],
+  "author": "Salman Shaikh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salmandev/everything-grok.git"
+  },
+  "homepage": "https://github.com/salmandev/everything-grok",
+  "scripts": {
+    "validate": "echo \"Validation placeholder - add skill/schema checks later\""
+  }
+}
