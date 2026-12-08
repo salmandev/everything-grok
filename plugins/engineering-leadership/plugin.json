@@ -1,0 +1,16 @@
+{
+  "name": "engineering-leadership",
+  "version": "1.0.0",
+  "description": "Engineering management, technical leadership, team health and decision making",
+  "skills": [
+    "engineering-leadership",
+    "leadership",
+    "decision-making",
+    "prioritization",
+    "feedback-integration",
+    "pre-mortem",
+    "decision-log",
+    "risk-assessment"
+  ],
+  "tags": ["leadership", "management", "engineering", "teams"]
+}
