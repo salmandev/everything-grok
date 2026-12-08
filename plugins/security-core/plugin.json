@@ -1,0 +1,16 @@
+{
+  "name": "security-core",
+  "version": "1.0.0",
+  "description": "Core security engineering: threat modeling, secure coding, zero trust, supply chain and key management",
+  "skills": [
+    "threat-modeling",
+    "secure-coding",
+    "security-mindset",
+    "zero-trust",
+    "supply-chain-security",
+    "key-management",
+    "cybersecurity",
+    "privacy-engineering"
+  ],
+  "tags": ["security", "appsec", "threat-modeling", "zero-trust", "supply-chain"]
+}
