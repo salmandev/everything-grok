@@ -1,6 +1,6 @@
 {
   "name": "everything-grok",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "The complete high-signal skills, rules, plugins and agent ecosystem for Grok. Built with Grok, for Grok.",
   "keywords": ["grok", "xai", "skills", "rules", "plugins", "agents", "post-quantum", "everything-grok"],
   "author": "Salman Shaikh",
@@ -11,6 +11,7 @@
   },
   "homepage": "https://github.com/salmandev/everything-grok",
   "scripts": {
-    "install-skills": "bash scripts/install-skills.sh"
+    "install-skills": "bash scripts/install-skills.sh",
+    "validate": "bash scripts/validate.sh"
   }
 }
