@@ -1,0 +1,17 @@
+{
+  "name": "productivity-pro",
+  "version": "1.0.0",
+  "description": "Personal and team productivity systems: planning, focus, energy, reviews and decision hygiene",
+  "skills": [
+    "planning",
+    "task-clarity",
+    "focus-execution",
+    "time-blocking",
+    "energy-management",
+    "review-rituals",
+    "decision-log",
+    "prioritization",
+    "knowledge-management"
+  ],
+  "tags": ["productivity", "focus", "planning", "habits", "execution"]
+}
