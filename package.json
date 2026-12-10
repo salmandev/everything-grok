@@ -1,17 +1,8 @@
 {
   "name": "everything-grok",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "The complete high-signal skills, rules, plugins and agent ecosystem for Grok. Built with Grok, for Grok.",
-  "keywords": [
-    "grok",
-    "xai",
-    "skills",
-    "rules",
-    "plugins",
-    "agents",
-    "post-quantum",
-    "everything-grok"
-  ],
+  "keywords": ["grok", "xai", "skills", "rules", "plugins", "agents", "post-quantum", "everything-grok"],
   "author": "Salman Shaikh",
   "license": "MIT",
   "repository": {
