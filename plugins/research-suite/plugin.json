@@ -1,0 +1,13 @@
+{
+  "name": "research-suite",
+  "version": "1.0.0",
+  "description": "Deep research, source evaluation, fact-checking and synthesis",
+  "skills": [
+    "deep-research",
+    "source-evaluation",
+    "fact-checking",
+    "competitive-analysis",
+    "research-to-engineering"
+  ],
+  "tags": ["research", "analysis", "fact-checking", "synthesis"]
+}
