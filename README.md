@@ -4,50 +4,44 @@
 
 Built with Grok, for Grok.
 
-[![Version](https://img.shields.io/badge/version-2.1.0-blue)](https://github.com/salmandev/everything-grok)
+[![Version](https://img.shields.io/badge/version-2.2.0-blue)](https://github.com/salmandev/everything-grok)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ---
-
-## What is this?
-
-A serious, high-quality ecosystem that gives Grok deep capabilities across reasoning, security (including Post-Quantum), multi-agent systems, engineering, writing, product, leadership, research, and productivity.
-
-## v2.1 Highlights
-
-- **100+ high-signal skills**
-- **Rules system** expanded (core + style + safety)
-- **7 plugins**:
-  - `post-quantum`
-  - `agent-excellence`
-  - `writing-pro`
-  - `security-core`
-  - `engineering-leadership`
-  - `product-strategy`
-  - `research-suite` ← new
-- Install script + AGENTS.md + CHANGELOG
 
 ## Quick Start
 
 ```bash
 git clone https://github.com/salmandev/everything-grok.git
 cd everything-grok
+
+# Install everything
 bash scripts/install-skills.sh
+
+# List plugins
+bash scripts/install-skills.sh --list-plugins
+
+# Install a plugin
+bash scripts/install-skills.sh --plugin post-quantum
 ```
 
-Skills install to `~/.grok/skills/` by default.
+## What's Included (v2.2)
 
-## Plugins
+- **100+ high-quality skills**
+- **Rules** (core, style, safety)
+- **9 Plugins**:
 
 | Plugin | Focus |
 |--------|------|
-| post-quantum | PQC migration & crypto-agility |
-| agent-excellence | Multi-agent, tool-use, memory, evaluation |
+| post-quantum | Post-Quantum Cryptography & crypto-agility |
+| agent-excellence | Multi-agent systems, tool-use, memory, evaluation |
 | writing-pro | Clarity, structure, persuasion, editing |
 | security-core | Threat modeling, secure coding, zero-trust |
-| engineering-leadership | Leading teams & technical decisions |
+| engineering-leadership | Technical leadership & decision making |
 | product-strategy | Product thinking, positioning, metrics |
-| research-suite | Deep research, fact-checking, synthesis |
+| research-suite | Deep research & fact-checking |
+| productivity-pro | Planning, focus, energy, reviews |
+| devops-sre | DevOps, SRE, observability, incidents |
 
 ## Philosophy
 
