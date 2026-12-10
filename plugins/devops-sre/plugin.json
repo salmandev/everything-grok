@@ -1,0 +1,15 @@
+{
+  "name": "devops-sre",
+  "version": "1.0.0",
+  "description": "DevOps, SRE and operational excellence",
+  "skills": [
+    "devops",
+    "observability",
+    "incident-response",
+    "system-design",
+    "performance-optimization",
+    "dependency-management",
+    "security-mindset"
+  ],
+  "tags": ["devops", "sre", "operations", "reliability", "observability"]
+}
