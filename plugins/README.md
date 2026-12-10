@@ -1,19 +1,41 @@
 # Plugins
 
-Curated bundles of related skills for major capability areas.
+Curated, installable bundles of related skills.
 
-## Available Plugins (v2.1)
+## Available Plugins
 
-| Plugin | Focus |
-|--------|------|
-| **post-quantum** | Post-Quantum Cryptography migration, inventory, hybrid schemes |
-| **agent-excellence** | Multi-agent orchestration, evaluation, tool-use, memory, context |
-| **writing-pro** | Clarity, structure, persuasion, editing, headlines, audience |
-| **security-core** | Threat modeling, secure coding, zero-trust, supply chain, privacy |
-| **engineering-leadership** | Leadership, decision making, prioritization, feedback, risk |
-| **product-strategy** | Product thinking, positioning, metrics, experiments |
-| **research-suite** | Deep research, source evaluation, fact-checking, synthesis |
+| Plugin | Description | Key Skills |
+|--------|-------------|----------|
+| **post-quantum** | Post-Quantum Cryptography migration & crypto-agility | post-quantum-cryptography, crypto-inventory, hybrid-cryptography, key-management |
+| **agent-excellence** | Building and evaluating high-performing agents | multi-agent-orchestration, tool-use-excellence, memory-systems, agent-evaluation |
+| **writing-pro** | Professional writing and communication | clarity, structure, persuasion, editing, headline-writing |
+| **security-core** | Practical security engineering | threat-modeling, secure-coding, zero-trust, supply-chain-security |
+| **engineering-leadership** | Leading engineering teams | engineering-leadership, decision-making, prioritization, pre-mortem |
+| **product-strategy** | Product direction and positioning | product-strategy, positioning, metrics-definition, experiment-design |
+| **research-suite** | Deep research and synthesis | deep-research, source-evaluation, fact-checking |
+| **productivity-pro** | Personal & team productivity systems | planning, focus-execution, energy-management, decision-log |
+| **devops-sre** | Operations and reliability | devops, observability, incident-response, system-design |
 
-## Format
+## Usage
 
-Each plugin has a `plugin.json` describing its skills and metadata.
+```bash
+# List plugins
+bash scripts/install-skills.sh --list-plugins
+
+# Install a plugin (installs its skills)
+bash scripts/install-skills.sh --plugin post-quantum
+```
+
+## Plugin Format
+
+Each plugin contains a `plugin.json`:
+
+```json
+{
+  "name": "plugin-name",
+  "version": "1.0.0",
+  "description": "Short description",
+  "skills": ["skill-a", "skill-b"],
+  "tags": ["tag1", "tag2"]
+}
+```
