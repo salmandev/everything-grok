@@ -2,40 +2,28 @@
 
 Curated, installable bundles of related skills.
 
-## Available Plugins
+## Available Plugins (v2.3)
 
-| Plugin | Description | Key Skills |
-|--------|-------------|----------|
-| **post-quantum** | Post-Quantum Cryptography migration & crypto-agility | post-quantum-cryptography, crypto-inventory, hybrid-cryptography, key-management |
-| **agent-excellence** | Building and evaluating high-performing agents | multi-agent-orchestration, tool-use-excellence, memory-systems, agent-evaluation |
-| **writing-pro** | Professional writing and communication | clarity, structure, persuasion, editing, headline-writing |
-| **security-core** | Practical security engineering | threat-modeling, secure-coding, zero-trust, supply-chain-security |
-| **engineering-leadership** | Leading engineering teams | engineering-leadership, decision-making, prioritization, pre-mortem |
-| **product-strategy** | Product direction and positioning | product-strategy, positioning, metrics-definition, experiment-design |
-| **research-suite** | Deep research and synthesis | deep-research, source-evaluation, fact-checking |
-| **productivity-pro** | Personal & team productivity systems | planning, focus-execution, energy-management, decision-log |
-| **devops-sre** | Operations and reliability | devops, observability, incident-response, system-design |
+| Plugin | Focus |
+|--------|------|
+| **core-reasoning** | Foundational reasoning & decision quality |
+| **post-quantum** | Post-Quantum Cryptography & crypto-agility |
+| **agent-excellence** | Multi-agent systems, tool-use, memory, evaluation |
+| **writing-pro** | Clarity, structure, persuasion, editing |
+| **security-core** | Threat modeling, secure coding, zero-trust |
+| **engineering-leadership** | Technical leadership & decision making |
+| **product-strategy** | Product thinking, positioning, metrics |
+| **research-suite** | Deep research & fact-checking |
+| **productivity-pro** | Planning, focus, energy, reviews |
+| **devops-sre** | DevOps, SRE, observability, incidents |
 
 ## Usage
 
 ```bash
-# List plugins
 bash scripts/install-skills.sh --list-plugins
-
-# Install a plugin (installs its skills)
-bash scripts/install-skills.sh --plugin post-quantum
+bash scripts/install-skills.sh --plugin core-reasoning
 ```
 
-## Plugin Format
+## Format
 
-Each plugin contains a `plugin.json`:
-
-```json
-{
-  "name": "plugin-name",
-  "version": "1.0.0",
-  "description": "Short description",
-  "skills": ["skill-a", "skill-b"],
-  "tags": ["tag1", "tag2"]
-}
-```
+Each plugin has a `plugin.json` with name, description, skills list, and tags.
