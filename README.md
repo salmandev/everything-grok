@@ -4,7 +4,7 @@
 
 Built with Grok, for Grok.
 
-[![Version](https://img.shields.io/badge/version-2.3.0-blue)](https://github.com/salmandev/everything-grok)
+[![Version](https://img.shields.io/badge/version-2.3.1-blue)](https://github.com/salmandev/everything-grok)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ---
@@ -44,7 +44,7 @@ Skills install to `~/.grok/skills/` by default.
 ### Rules
 Persistent behavioral guidelines:
 - Core: truth-seeking, intellectual honesty, curiosity, humility
-- Style: clarity, conciseness, directness
+- Style: clarity, conciseness, directness, precision
 - Safety: responsible-use
 
 ### Plugins (10)
