@@ -1,13 +1,15 @@
 # Changelog
 
-## [2.2.0] — 2026-12-11
+## [2.3.0] — 2026-12-26
 
 ### Added
-- Plugin: `productivity-pro`
-- Plugin: `devops-sre`
-- Significantly improved `scripts/install-skills.sh` (better plugin support + `--list-plugins`)
+- Skills: `leverage`, `tradeoff-analysis`, `systems-thinking`, `code-ownership`
+- Rules: `directness`, `humility`
+- Plugin: `core-reasoning`
+- Improved skill template
 
-### Plugins now available (9 total)
+### Plugins now (10)
+- core-reasoning
 - post-quantum
 - agent-excellence
 - writing-pro
@@ -18,17 +20,12 @@
 - productivity-pro
 - devops-sre
 
-## [2.1.0] — 2026-12-11
+## [2.2.x] — 2026-12-11
 
-### Added
-- Rules: `curiosity`, `responsible-use`
-- Plugin: `research-suite`
-- CHANGELOG.md
+- productivity-pro + devops-sre plugins
+- Improved install script + validate.sh
+- Expanded rules and docs
 
 ## [2.0.0] — 2026-12-08
 
-### Added
-- Full ecosystem foundation (skills + rules + plugins)
-- 100+ high-quality skills
-- Initial plugins and core rules
-- AGENTS.md + install script
+- Full ecosystem foundation launched
