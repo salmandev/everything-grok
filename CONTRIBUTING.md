@@ -1,37 +1,45 @@
 # Contributing to everything-grok
 
-Thank you for wanting to improve this collection.
+Thank you for helping improve this ecosystem.
 
 ## Core Principles
 
-1. **A skill must earn its place.** It should encode non-obvious, high-leverage knowledge or procedures that meaningfully improve Grok's performance on real tasks.
-2. **Prefer depth over breadth.** One excellent skill is better than five mediocre ones.
-3. **Follow the official skill format** strictly (see `templates/skill-template`).
-4. **Write for the model, not for humans.** The body of `SKILL.md` is loaded into context. Be concise, imperative, and token-efficient.
-5. **Test your skill.** Use it on real tasks and iterate before submitting.
+1. **A skill must earn its place.** It should encode non-obvious, high-leverage knowledge that meaningfully improves real work.
+2. **Prefer depth over breadth.** One excellent skill beats five mediocre ones.
+3. **Follow the skill format** (see `templates/SKILL.md`).
+4. **Write for the model.** Be concise, structured, and useful in context.
+5. **Test before submitting.** Use the skill on real tasks.
 
 ## Skill Quality Bar
 
-A good skill:
-- Has a clear, specific trigger description
-- Contains knowledge Grok does not already have reliably
-- Uses progressive disclosure (heavy details go into `references/`)
-- Avoids duplicating general knowledge or the system prompt
-- Is written in clear imperative style
+A strong skill has:
+- A clear, specific `description` (this is the trigger)
+- High-signal principles and practices
+- Explicit anti-patterns
+- No unnecessary fluff or duplication of general knowledge
 
 ## How to Add a Skill
 
-1. Copy the template from `templates/skill-template/`
-2. Place it under the most appropriate category in `skills/`
-3. Write a strong description (this is the trigger)
-4. Keep `SKILL.md` under ~500 lines
-5. Open a pull request with a clear explanation of why the skill is valuable
+1. Copy `templates/SKILL.md`
+2. Place it under the best category in `skills/`
+3. Write a precise description
+4. Keep the body focused
+5. Open a PR explaining why it is valuable
+
+## Adding Rules
+
+Rules are short, persistent behavioral constraints.  
+Place them under `rules/core/`, `rules/style/`, or `rules/safety/`.
+
+## Adding Plugins
+
+A plugin is a curated bundle. Create a folder under `plugins/` with a `plugin.json` that lists the skills it includes.
 
 ## What We Generally Reject
 
-- Skills that just restate common prompting advice
-- Overly broad "do everything" skills
+- Restatements of common prompting advice
+- Overly broad “do everything” skills
 - Skills without clear activation conditions
-- Skills that bloat context without proportional value
+- Low-signal or context-bloating content
 
 Questions? Open an issue.
