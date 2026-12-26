@@ -1,0 +1,15 @@
+{
+  "name": "ops-excellence",
+  "version": "1.0.0",
+  "description": "Operational excellence: incidents, on-call, runbooks and reliability practices",
+  "skills": [
+    "incident-response",
+    "incident-command",
+    "blameless-postmortem",
+    "on-call-excellence",
+    "runbook-design",
+    "observability",
+    "devops"
+  ],
+  "tags": ["ops", "sre", "incidents", "on-call", "reliability"]
+}
