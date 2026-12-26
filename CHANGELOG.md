@@ -1,23 +1,29 @@
 # Changelog
 
-## [2.3.1] — 2026-12-26
+## [2.4.0] — 2026-12-26
 
 ### Added
-- Skills: `confirmation-bias`, `incident-command`, `blameless-postmortem`
-- Rule: `precision`
+- Skills: `on-call-excellence`, `runbook-design`, `incident-command`, `blameless-postmortem`, `confirmation-bias`
+- Rules: `precision`, `evidence`
+- Plugin: `ops-excellence`
 - Strengthened CONTRIBUTING.md
 
-## [2.3.0] — 2026-12-26
+### Plugins now (11)
+- core-reasoning
+- post-quantum
+- agent-excellence
+- writing-pro
+- security-core
+- engineering-leadership
+- product-strategy
+- research-suite
+- productivity-pro
+- devops-sre
+- ops-excellence
 
-### Added
-- Skills: `leverage`, `tradeoff-analysis`, `systems-thinking`, `code-ownership`
-- Rules: `directness`, `humility`
-- Plugin: `core-reasoning`
-- Improved skill template and README
+## [2.3.x] — 2026-12-26
 
-## [2.2.x] — 2026-12-11
-
-- Additional plugins, improved install + validate scripts
+- Core reasoning expansion, leverage, tradeoff-analysis, systems-thinking, etc.
 
 ## [2.0.0] — 2026-12-08
 
