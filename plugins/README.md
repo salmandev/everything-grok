@@ -2,7 +2,7 @@
 
 Curated, installable bundles of related skills.
 
-## Available Plugins (v2.3)
+## Available Plugins (v2.4)
 
 | Plugin | Focus |
 |--------|------|
@@ -15,15 +15,12 @@ Curated, installable bundles of related skills.
 | **product-strategy** | Product thinking, positioning, metrics |
 | **research-suite** | Deep research & fact-checking |
 | **productivity-pro** | Planning, focus, energy, reviews |
-| **devops-sre** | DevOps, SRE, observability, incidents |
+| **devops-sre** | DevOps, SRE, observability |
+| **ops-excellence** | Incidents, on-call, runbooks, reliability |
 
 ## Usage
 
 ```bash
 bash scripts/install-skills.sh --list-plugins
-bash scripts/install-skills.sh --plugin core-reasoning
+bash scripts/install-skills.sh --plugin ops-excellence
 ```
-
-## Format
-
-Each plugin has a `plugin.json` with name, description, skills list, and tags.
